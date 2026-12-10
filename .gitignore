@@ -1,0 +1,21 @@
+# Ansys HFSS Simulation Cache and Temporary Results
+*.aedtresults/
+*.aedb/
+*.lock
+*.log
+*.auto
+*.bak
+*temp*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
